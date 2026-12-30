@@ -2,7 +2,7 @@
 
 A free pixel rain scene maker for OBS. Turn a moonlit skyline into a starting screen, break card or stream ending. For gameplay, switch to transparent rain and layer it above your own video.
 
-**[Open the free editor](https://mmmmmmc258-oss.github.io/noirrain/)** · [Download the offline files](https://github.com/mmmmmmc258-oss/noirrain/archive/refs/heads/main.zip)
+**[Open the free editor](https://mmmmmmc258-oss.github.io/noirrain/)** · [Download the offline files](https://github.com/mmmmmmc258-oss/noirrain/releases/latest/download/NoirRain-Lite.zip)
 
 ![Skyline preview with light rain, a moon, rooftop wires and a tower](skyline.gif)
 
@@ -33,3 +33,4 @@ For four additional locations, premade MP4 and WebM loops, local image import an
 ---
 
 **中文使用说明**　打开[免费编辑器](https://mmmmmmc258-oss.github.io/noirrain/)，先选预设，再改标题、雨量和倒计时。用 **Save OBS scene** 导出单个 HTML 文件。在 OBS 中添加「浏览器」来源，勾选「本地文件」，选择该文件，尺寸填 1920 × 1080。要在摄像头或游戏上叠加雨丝，勾选 **Transparent rain overlay**。可商用于游戏、直播与视频，请勿单独转售或分发素材。
+
