@@ -1,0 +1,15 @@
+NoirRain Lite 1.0  /  Free personal and commercial use
+
+You may use and customize this editor locally. You may include your
+exports in personal or commercial games, streams and videos. Credit to
+NoirFrame is appreciated and optional.
+
+Do not repackage, redistribute, resell or re-upload the editor, template
+files or standalone assets. Share the original repository link instead.
+Files can be included as a component of a finished game.
+
+This non-exclusive license covers the Lite files distributed here. It
+does not grant rights to any third-party material you add.
+
+This project contains code and procedural graphics made with generative
+AI assistance. No affiliation with OBS Studio or Ren'Py is implied.
