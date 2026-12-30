@@ -350,7 +350,7 @@ function refresh(){
  if(by("photoinfo")&&!photo)by("photoinfo").textContent="PNG, JPG or WebP · Center crop · Processed locally";
  by('rr').textContent=c.rain+'%';by('dd').textContent=tr?'—':c.shade+'%';by('ss').textContent=c.size+'%';
  by('shade').disabled=tr;by('stage').classList.toggle('alpha',tr);
- by('current').textContent=tr?'Rain only':photo?'Your backdrop':library.find(s=>s.key===active).name;
+ by('current').textContent=tr?'Rain only':photo?'Your backdrop':library[0].preset?'Skyline':library.find(s=>s.key===active).name;
  by('pause').textContent=playing?'Pause':'Play';
  by('library').querySelectorAll('button').forEach(b=>{const item=library.find(s=>s.key===b.dataset.name);const match=item?.preset?item.transparent===tr&&c.text===item.txt&&c.minutes===item.mins:!tr&&!photo&&b.dataset.name===active;b.setAttribute('aria-pressed',String(match))});
  by('status').textContent=tr&&c.rain===0&&!c.text&&!c.sub&&!c.minutes?'Empty overlay. Add rain or text.':'Local HTML · 1080p PNG · No watermark';
@@ -387,4 +387,5 @@ by('obs').onclick=()=>save(new Blob([playerHTML(cfg())],{type:'text/html;charset
 by('still').onclick=()=>surface.toBlob(blob=>save(blob,'png'));
 refresh();requestAnimationFrame(animate)
 </script></body></html>
+
 
